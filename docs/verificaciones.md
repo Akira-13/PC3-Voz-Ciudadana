@@ -30,7 +30,7 @@ Directorio de evidencias: https://drive.google.com/drive/folders/1FDWEWrPXV-jrG5
 
 ## **CP-03.1:** Límite de firmas y congelamiento de propuesta
 
-- Se verifica que, al llegar a las 4 firmas, se congela la propuesta y se envía al congreso.
+- Se verifica que, al llegar a las 4 firmas, se congela la propuesta mediante Facade y se envía al congreso mediante Adapter.
 
 - Por simplicidad, se consideran solo 3 firmas como el límite.
 
