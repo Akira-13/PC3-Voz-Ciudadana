@@ -4,7 +4,7 @@ from typing import List, Dict
 class PropuestaBD:
     def __init__(self, id: int, titulo: str, texto: str):
         self.id = id
-        self.titulo = texto
+        self.titulo = titulo
         self.texto = texto
         self.fecha_creacion = datetime.now()
         self.firmas: set = set()  # Almacena IDs únicos de ciudadanos
